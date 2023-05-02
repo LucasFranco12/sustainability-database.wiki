@@ -10,8 +10,8 @@
 
 ### [CSC315 Phase Va: Implementation – Tables and Queries](https://github.com/TCNJ-degoodj/cab-project-9/blob/main/database/queries.sql)
 
-### [CSC315 Phase Vb: Implementation – User Interface] (https://github.com/TCNJ-degoodj/cab-project-9/tree/main/src)
+### [CSC315 Phase Vb: Implementation – User Interface](https://github.com/TCNJ-degoodj/cab-project-9/tree/main/src)
 
-### [CSC315 Phase VI: Handover – Tested Final Product] (https://github.com/TCNJ-degoodj/cab-project-9)
+### [CSC315 Phase VI: Handover – Tested Final Product](https://github.com/TCNJ-degoodj/cab-project-9)
 
 ### Collab Phase IV: Final Submissions – [Video](https://github.com/TCNJ-degoodj/cab-project-9/blob/main/docs/PHASE%20IV.%20FINAL%20VIDEO) and [Writing](https://github.com/TCNJ-degoodj/cab-project-9/blob/main/docs/Phase%20IV.%20%20Final%20Submissions.pdf)
