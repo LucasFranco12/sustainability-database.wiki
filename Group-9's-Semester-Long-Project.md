@@ -8,7 +8,7 @@
 
 ### [CSC315 Phase IV: Database Design](https://github.com/TCNJ-degoodj/cab-project-9/blob/main/docs/Phase%20IV%20-%20Elaboration_%20Database%20Design%20(2).pdf)
 
-### [CSC315 Phase Va: Implementation – Tables and Queries](https://github.com/TCNJ-degoodj/cab-project-9/blob/main/docs/CSC315_%20Phase%20V(a)%20Queries.pdf)
+### [CSC315 Phase Va: Implementation – Tables and Queries](https://github.com/TCNJ-degoodj/cab-project-9/blob/main/database/queries.sql)
 
 ### CSC315 Phase Vb: Implementation – User Interface (Within the repository)
 
